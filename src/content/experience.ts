@@ -59,16 +59,16 @@ export const experience: ExperienceItem[] = [
     id: "forit-amia",
     company: "ForIT Software Factory · AMIA",
     role: {
-      es: "Developer Ownership",
-      en: "Developer Ownership",
+      es: "Full Stack Developer",
+      en: "Full Stack Developer",
     },
     period: {
       es: "ago. 2025 – abr. 2026 · 9 meses",
       en: "Aug 2025 – Apr 2026 · 9 months",
     },
     description: {
-      es: "Primer trabajo en IT en un proyecto real con cliente real. Evolucioné de Developer a Developer Ownership: me volví el referente técnico del equipo, tomé decisiones junto al líder y acompañé a nuevos integrantes. Plataforma de recruiting multi-tenant para AMIA, en producción y en uso.",
-      en: "First IT job on a real project with a real client. Grew from Developer to Developer Ownership: became the technical go-to for the team, made decisions with the lead and onboarded new members. Multi-tenant recruiting platform for AMIA, live in production.",
+      es: "Primer trabajo en IT en un proyecto real con cliente real. Me volví el referente técnico del equipo, tomé decisiones junto al líder y acompañé a nuevos integrantes. Plataforma de recruiting multi-tenant para AMIA, en producción y en uso.",
+      en: "First IT job on a real project with a real client. Became the technical go-to for the team, made decisions with the lead and onboarded new members. Multi-tenant recruiting platform for AMIA, live in production.",
     },
     highlights: {
       es: [

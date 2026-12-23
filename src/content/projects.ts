@@ -18,12 +18,12 @@ export const projects: Project[] = [
       en: "Mundialito – World Cup 2026 PWA",
     },
     shortDescription: {
-      es: "Prode + fantasy league para el Mundial 2026. PWA mobile-first con ligas privadas, leaderboards en tiempo real y logros desbloqueables.",
-      en: "Prediction game + fantasy league for World Cup 2026. Mobile-first PWA with private leagues, real-time leaderboards and unlockable achievements.",
+      es: "Prode + fantasy league para el Mundial 2026. PWA mobile-first con ligas privadas, tablas de posiciones que se actualizan solas y logros desbloqueables.",
+      en: "Prediction game + fantasy league for World Cup 2026. Mobile-first PWA with private leagues, auto-refreshing leaderboards and unlockable achievements.",
     },
     longDescription: {
-      es: "Aplicación web progresiva que combina dos formatos de juego entre amigos: un prode de predicciones de resultados y una fantasy league donde armás tu equipo con jugadores reales de las 48 selecciones. Incluye ligas privadas con código de invitación, leaderboards en tiempo real vía WebSocket, sistema de puntajes y notificaciones push. Gratis y sin publicidad.",
-      en: "Progressive web app combining two game formats among friends: a results prediction game and a fantasy league where you build your team from real players across the 48 national teams. Includes private leagues with invite codes, real-time leaderboards over WebSocket, a scoring system and push notifications. Free and ad-free.",
+      es: "Aplicación web progresiva que combina dos formatos de juego entre amigos: un prode de predicciones de resultados y una fantasy league donde armás tu equipo con jugadores reales de las 48 selecciones. Incluye ligas privadas con código de invitación, tablas de posiciones que se actualizan solas, sistema de puntajes y notificaciones push. Gratis y sin publicidad.",
+      en: "Progressive web app combining two game formats among friends: a results prediction game and a fantasy league where you build your team from real players across the 48 national teams. Includes private leagues with invite codes, auto-refreshing leaderboards, a scoring system and push notifications. Free and ad-free.",
     },
     role: {
       es: "Full Stack Developer (proyecto personal)",
@@ -40,25 +40,24 @@ export const projects: Project[] = [
       "express",
       "drizzle",
       "turso",
-      "websocket",
       "jwt",
       "pwa",
     ],
     architectureHighlights: {
       es: [
         "PWA con funcionalidad offline y notificaciones push (Web Push API + VAPID).",
-        "Leaderboards en tiempo real con WebSocket y salas por liga.",
-        "Auth JWT stateless (access de 15 min + refresh de 30 días).",
-        "Sistema de puntajes del prode: 5 pts resultado exacto, 3 pts diferencia + ganador, 1 pt ganador. Lock automático 1h antes de cada partido.",
+        "Marcadores en vivo con consulta periódica (cada 30 s) y tablas de liga cada 60 s, pausadas en segundo plano para cuidar el servidor.",
+        "Auth con JWT (access de 1 h + refresh de 30 días) con rotación de refresh tokens y detección de reuso.",
+        "Sistema de puntajes del prode: 5 pts resultado exacto, 3 pts diferencia + ganador, 1 pt ganador. Cierre automático 5 minutos antes de cada partido.",
         "Fantasy: equipos de 15 jugadores (2 ARQ, 5 DEF, 5 MED, 3 DEL), capitán/vice y 11 titulares sobre las 48 selecciones.",
         "Estado con Zustand persistido + TanStack Query; base distribuida Turso (libSQL) con Drizzle ORM.",
         "Deploy: API en Render, frontend en Vercel, con CI/CD vía GitHub Actions.",
       ],
       en: [
         "PWA with offline support and push notifications (Web Push API + VAPID).",
-        "Real-time leaderboards over WebSocket with league-specific rooms.",
-        "Stateless JWT auth (15-min access + 30-day refresh).",
-        "Prediction scoring: 5 pts exact score, 3 pts goal difference + winner, 1 pt winner. Automatic lock 1h before each match.",
+        "Live scores via polling (every 30 s) and league tables every 60 s, paused in the background to spare the server.",
+        "JWT auth (1-hour access + 30-day refresh) with refresh token rotation and reuse detection.",
+        "Prediction scoring: 5 pts exact score, 3 pts goal difference + winner, 1 pt winner. Automatic lock 5 minutes before each match.",
         "Fantasy: 15-player squads (2 GK, 5 DEF, 5 MID, 3 FWD), captain/vice and 11 starters across the 48 national teams.",
         "Zustand persisted state + TanStack Query; distributed Turso (libSQL) database with Drizzle ORM.",
         "Deploy: API on Render, frontend on Vercel, with CI/CD via GitHub Actions.",
@@ -74,8 +73,8 @@ export const projects: Project[] = [
         en: "Largest personal project: full-stack monorepo with end-to-end TypeScript (99% of the code).",
       },
       ownership: {
-        es: "Rol único: diseño de producto, frontend, backend, base de datos, tiempo real y deploy.",
-        en: "Sole role: product design, frontend, backend, database, real-time and deployment.",
+        es: "Rol único: diseño de producto, frontend, backend, base de datos y deploy.",
+        en: "Sole role: product design, frontend, backend, database and deployment.",
       },
       metrics: {
         es: "~40 usuarios durante el Mundial · 104 partidos · 48 selecciones · 20 logros · TypeScript 99%",
@@ -165,8 +164,8 @@ export const projects: Project[] = [
       en: "Fullstack development of a multi-tenant employment service platform for AMIA, focused on clean architecture, TDD and a clear user experience for admins, companies and applicants.",
     },
     role: {
-      es: "Developer Ownership en ForIT Software Factory",
-      en: "Developer Ownership at ForIT Software Factory",
+      es: "Full Stack Developer en ForIT Software Factory",
+      en: "Full Stack Developer at ForIT Software Factory",
     },
     techStack: [
       "react",
@@ -203,8 +202,8 @@ export const projects: Project[] = [
         en: "Professional project for AMIA within ForIT Software Factory.",
       },
       ownership: {
-        es: "Rol principal: Developer Ownership (evolución desde Developer → Developer Quality). Llegué a ser el más veterano del proyecto: tomé decisiones técnicas junto al líder, guié al equipo y fui mentor tanto del producto (múltiples funcionalidades) como de compañeros que se incorporan. Referente técnico del proyecto.",
-        en: "Lead role: Developer Ownership (evolved from Developer → Developer Quality). I became the longest-standing member of the project: I made technical decisions with the leader, guided the team and mentored both for the product (many features) and for new joiners. Technical go-to for the project.",
+        es: "Rol: Full Stack Developer. Llegué a ser el más veterano del proyecto: tomé decisiones técnicas junto al líder, guié al equipo y fui mentor tanto del producto (múltiples funcionalidades) como de compañeros que se incorporan. Referente técnico del proyecto.",
+        en: "Role: Full Stack Developer. I became the longest-standing member of the project: I made technical decisions with the leader, guided the team and mentored both for the product (many features) and for new joiners. Technical go-to for the project.",
       },
       metrics: {
         es: "8 módulos en producción · 2 roles de usuario · TDD con Vitest",
@@ -286,8 +285,8 @@ export const projects: Project[] = [
       en: "El Impostor – Party Game PWA",
     },
     shortDescription: {
-      es: "Juego de fiesta PWA para móvil con uno o más impostores, animaciones suaves y modo offline.",
-      en: "Mobile-first party game PWA with one or more impostors, smooth animations and offline mode.",
+      es: "Juego de fiesta PWA para móvil con uno o más impostores, animaciones suaves e instalable en el celular.",
+      en: "Mobile-first party game PWA with one or more impostors, smooth animations, installable on your phone.",
     },
     longDescription: {
       es: "Aplicación web progresiva inspirada en juegos como Among Us y Codenames. El teléfono pasa de mano en mano, asignando roles ocultos y palabras secretas, con foco en una experiencia fluida en dispositivos móviles.",
@@ -306,14 +305,14 @@ export const projects: Project[] = [
     ],
     architectureHighlights: {
       es: [
-        "PWA offline-first: más de 1.600 palabras en 13 categorías disponibles sin internet.",
+        "App instalable: más de 1.600 palabras en 13 categorías incluidas en la app, sin pedirlas a un servidor.",
         "IA generativa integrada con OpenRouter: fallback automático entre 5 modelos gratuitos con lógica de reintento y parseo multi-tier para respuestas inconsistentes.",
         "Caché en localStorage con TTL de 7 días y evicción por cuota — evita re-generar categorías ya pedidas.",
         "Fisher-Yates shuffle para asignación de roles sin sesgo estadístico.",
         "Máquina de estados de juego via hooks: transiciones válidas entre pantallas con AnimatePresence.",
       ],
       en: [
-        "Offline-first PWA: 1,600+ words across 13 categories available without internet.",
+        "Installable app: 1,600+ words across 13 categories bundled in, with no server requests.",
         "Generative AI via OpenRouter: automatic fallback across 5 free models with retry logic and multi-tier response parsing for inconsistent outputs.",
         "localStorage cache with 7-day TTL and quota-based eviction — avoids re-generating already-fetched categories.",
         "Fisher-Yates shuffle for statistically unbiased role assignment.",
@@ -334,8 +333,8 @@ export const projects: Project[] = [
         en: "Sole role: design, development and UX decisions.",
       },
       metrics: {
-        es: "1.600+ palabras offline · 5 modelos IA con fallback · 13 categorías",
-        en: "1,600+ words offline · 5 AI models with fallback · 13 categories",
+        es: "1.600+ palabras · 5 modelos IA con fallback · 13 categorías",
+        en: "1,600+ words · 5 AI models with fallback · 13 categories",
       },
     },
   },
@@ -434,9 +433,7 @@ export const projects: Project[] = [
         "Data model focused on properties, users and reviews.",
       ],
     },
-    links: {
-      github: "https://github.com/LucioDelCorroRaffetto/Mobi",
-    },
+    links: {},
     meta: {
       context: {
         es: "Proyecto integrador del programa de Programación Web Full Stack.",
