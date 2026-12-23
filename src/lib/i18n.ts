@@ -122,7 +122,7 @@ export type I18n = {
 export const i18n: Record<Locale, I18n> = {
   es: {
     footerBuilt: "Construido como product lab con TypeScript y Tailwind CSS.",
-    heroTagline: "Full Stack · Team Lead · Ing. Sistemas UBA",
+    heroTagline: "Full Stack · Ing. Sistemas UBA",
     heroH1Pre: "Construyo productos cuidando",
     heroH1Highlight: "código, UX y arquitectura.",
     heroBio:
@@ -141,7 +141,7 @@ export const i18n: Record<Locale, I18n> = {
     aboutEyebrow: "Sobre mí",
     aboutHeading: "Full stack con mentalidad de producto.",
     aboutPara1:
-      "Empecé a trabajar en un equipo real antes de cumplir un año de experiencia. En AMIA apliqué TDD, Arquitectura Limpia y monorepo multi-tenant desde el primer día — hasta convertirme en el referente técnico del proyecto. Hoy lidero un equipo en ZLE Store mientras estudio Ingeniería en Sistemas en la UBA.",
+      "Empecé a trabajar en un equipo real antes de cumplir un año de experiencia. En AMIA apliqué TDD, Arquitectura Limpia y monorepo multi-tenant desde el primer día — hasta convertirme en el referente técnico del proyecto. En 2026 lideré un equipo de 6 desarrolladores en ZLE Store, donde hoy sigo como desarrollador mientras estudio Ingeniería en Sistemas en la UBA.",
     aboutPara2:
       "Mi foco: entender el problema antes de escribir código. Construir sistemas mantenibles, testeables y pensados tanto para el usuario final como para quien los mantenga después.",
     aboutStackLabel: "Stack & prácticas",
@@ -262,7 +262,7 @@ export const i18n: Record<Locale, I18n> = {
   },
   en: {
     footerBuilt: "Built as a small product lab with TypeScript and Tailwind CSS.",
-    heroTagline: "Full Stack · Team Lead · Systems Eng. UBA",
+    heroTagline: "Full Stack · Systems Eng. UBA",
     heroH1Pre: "I build products caring about",
     heroH1Highlight: "code, UX and architecture.",
     heroBio:
@@ -281,7 +281,7 @@ export const i18n: Record<Locale, I18n> = {
     aboutEyebrow: "About me",
     aboutHeading: "Full stack with a product mindset.",
     aboutPara1:
-      "I started working in a real team before completing one year of experience. At AMIA I applied TDD, Clean Architecture and a multi-tenant monorepo from day one — growing into the technical go-to for the project. I now lead a team at ZLE Store while studying Systems Engineering at UBA.",
+      "I started working in a real team before completing one year of experience. At AMIA I applied TDD, Clean Architecture and a multi-tenant monorepo from day one — growing into the technical go-to for the project. In 2026 I led a team of 6 developers at ZLE Store, where I continue as a developer while studying Systems Engineering at UBA.",
     aboutPara2:
       "My focus: understand the problem before writing code. Build systems that are maintainable, testable and designed for both the end user and the next dev who maintains them.",
     aboutStackLabel: "Stack & practices",

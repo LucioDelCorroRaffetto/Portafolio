@@ -20,6 +20,38 @@ export const learning: LearningItem[] = [
     },
   },
   {
+    id: "oracle-agentic-ai",
+    institution: "Oracle",
+    program: {
+      es: "Oracle Certified Foundations Associate – Agentic AI",
+      en: "Oracle Certified Foundations Associate – Agentic AI",
+    },
+    period: {
+      es: "Sep 2026",
+      en: "Sep 2026",
+    },
+    description: {
+      es: "Certificación oficial: fundamentos de agentes de IA y arquitectura MCP (tools, resources y prompts).",
+      en: "Official certification: AI agent fundamentals and MCP architecture (tools, resources and prompts).",
+    },
+  },
+  {
+    id: "talento-tech",
+    institution: "Talento Tech",
+    program: {
+      es: "Desarrollador Plataforma Salesforce",
+      en: "Salesforce Platform Developer",
+    },
+    period: {
+      es: "May 2025 – Jul 2025",
+      en: "May 2025 – Jul 2025",
+    },
+    description: {
+      es: "Formación en desarrollo sobre la plataforma Salesforce.",
+      en: "Training in development on the Salesforce platform.",
+    },
+  },
+  {
     id: "forit-program",
     institution: "ForIT Software Factory",
     program: {

@@ -10,6 +10,36 @@ export interface Testimonial {
 
 export const testimonials: Testimonial[] = [
   {
+    name: "Eduardo Emanuel Cabral",
+    role: "Full Stack Developer",
+    company: "ForIT",
+    initials: "EC",
+    date: "Noviembre 2026",
+    relation: {
+      es: "Lucio fue su Team Leader",
+      en: "Lucio was his Team Leader",
+    },
+    quote: {
+      es: "Tuve el gusto de trabajar con Lucio en ForIT Software Factory, donde fue mi Team Leader. Se destacaba por su claridad técnica, sus code reviews y su forma de organizar al equipo y asignar tareas, siempre con paciencia y con un feedback que realmente ayudaba a crecer. Gracias a eso mejoré mucho mi rapidez y mi forma de encarar los problemas.",
+      en: "I had the pleasure of working with Lucio at ForIT Software Factory, where he was my Team Leader. He stood out for his technical clarity, his code reviews and the way he organized the team and assigned tasks, always with patience and with feedback that truly helped people grow. Thanks to that, I greatly improved my speed and the way I approach problems.",
+    },
+  },
+  {
+    name: "Mariel Gutiérrez",
+    role: "Full Stack Developer",
+    company: "ForIT",
+    initials: "MG",
+    date: "Agosto 2026",
+    relation: {
+      es: "Lucio fue su Tech Lead",
+      en: "Lucio was her Tech Lead",
+    },
+    quote: {
+      es: "Trabajé con Lucio en un proyecto en ForIT Software Factory, donde se destaca por su rol de Tech Lead y por su gran compromiso con el equipo. Desde el primer día que me integré, estuvo siempre dispuesto a resolver dudas, acompañar y tomar decisiones para orientar al equipo.",
+      en: "I worked with Lucio on a project at ForIT Software Factory, where he stands out for his role as Tech Lead and his great commitment to the team. From the first day I joined, he was always willing to answer questions, offer support and make decisions to guide the team.",
+    },
+  },
+  {
     name: "Tamara Benitez",
     role: "Backend Engineer",
     company: "Cloud & Distributed Systems",

@@ -4,32 +4,54 @@ export type { ExperienceItem } from "@/types/experience";
 
 export const experience: ExperienceItem[] = [
   {
+    id: "forit-fullstack",
+    company: "ForIT Software Factory",
+    role: {
+      es: "Full Stack Developer",
+      en: "Full Stack Developer",
+    },
+    period: {
+      es: "dic. 2026 · actualidad",
+      en: "Dec 2026 · present",
+    },
+    description: {
+      es: "Desarrollo full stack en los proyectos de la software factory. Continúo en el e-commerce mayorista que antes lideré.",
+      en: "Full stack development across the software factory's projects. I continue on the wholesale e-commerce platform I previously led.",
+    },
+    highlights: {
+      es: ["Stack: TypeScript · React · Node.js · Express · MySQL · Vitest · Docker · AWS."],
+      en: ["Stack: TypeScript · React · Node.js · Express · MySQL · Vitest · Docker · AWS."],
+    },
+  },
+  {
     id: "forit-zle",
     company: "ForIT Software Factory · ZLE Store",
     role: {
-      es: "Team Lead",
-      en: "Team Lead",
+      es: "Technical Lead",
+      en: "Technical Lead",
     },
     period: {
-      es: "abr. 2026 · actualidad",
-      en: "Apr 2026 · present",
+      es: "mar. 2026 – dic. 2026",
+      en: "Mar 2026 – Dec 2026",
     },
     description: {
-      es: "Liderazgo técnico de un equipo en un e-commerce mayorista. Responsable de organizar el trabajo, tomar decisiones de arquitectura, hacer code review y acompañar al equipo en el día a día. Primeras semanas: entender cómo trabaja el equipo, generar claridad y destrabar bloqueos más que tener todas las respuestas.",
-      en: "Technical leadership of a team building a wholesale e-commerce platform. Responsible for organizing work, making architecture decisions, doing code reviews and supporting the team daily. First weeks: understanding how the team works, generating clarity and unblocking issues rather than having all the answers.",
+      es: "Lideré un equipo de 6 desarrolladores junior en un e-commerce mayorista, con sprints de 2 semanas, y lo llevamos a producción.",
+      en: "Led a team of 6 junior developers on a wholesale e-commerce platform, in 2-week sprints, and we took it to production.",
     },
     highlights: {
       es: [
-        "Toma de decisiones de arquitectura y priorización de features.",
-        "Code review y mentoría al equipo.",
-        "Stack: TypeScript · React · Node.js · MySQL · Docker · Vitest · Storybook.",
-        "Prácticas: TDD, Arquitectura Limpia, monorepo con Yarn Workspaces.",
+        "Migración al sitio nuevo con 2237 redirecciones verificadas por script.",
+        "Flujo de cobros con tokenización: los datos de tarjeta nunca pasan por el backend.",
+        "Envío masivo de newsletters con AWS SES, con control de concurrencia.",
+        "Ambientes en AWS (EC2, S3) y pipelines con GitHub Actions.",
+        "Tests unitarios en un código con cobertura mínima y code review asistido por IA.",
       ],
       en: [
-        "Architecture decisions and feature prioritization.",
-        "Code review and team mentoring.",
-        "Stack: TypeScript · React · Node.js · MySQL · Docker · Vitest · Storybook.",
-        "Practices: TDD, Clean Architecture, monorepo with Yarn Workspaces.",
+        "Migration to the new site with 2,237 redirects verified by script.",
+        "Tokenized payment flow: card data never touches the backend.",
+        "Bulk newsletter delivery with AWS SES, with concurrency control.",
+        "AWS environments (EC2, S3) and GitHub Actions pipelines.",
+        "Unit tests on a codebase with minimal coverage and AI-assisted code review.",
       ],
     },
   },

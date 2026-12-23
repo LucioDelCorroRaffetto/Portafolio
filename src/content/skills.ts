@@ -38,8 +38,8 @@ export const skillCategories: SkillCategory[] = [
       en: "Backend",
     },
     items: {
-      es: ["Node.js", "Express.js", "NestJS", "APIs REST", "Autenticación básica"],
-      en: ["Node.js", "Express.js", "NestJS", "REST APIs", "Basic authentication"],
+      es: ["Node.js", "Express.js", "NestJS", "APIs REST", "JWT / OAuth"],
+      en: ["Node.js", "Express.js", "NestJS", "REST APIs", "JWT / OAuth"],
     },
   },
   {
@@ -49,8 +49,8 @@ export const skillCategories: SkillCategory[] = [
       en: "Databases",
     },
     items: {
-      es: ["PostgreSQL", "MySQL", "Sequelize", "TypeORM", "Modelado relacional básico"],
-      en: ["PostgreSQL", "MySQL", "Sequelize", "TypeORM", "Basic relational modeling"],
+      es: ["PostgreSQL", "MySQL", "Sequelize", "TypeORM", "Modelado relacional"],
+      en: ["PostgreSQL", "MySQL", "Sequelize", "TypeORM", "Relational modeling"],
     },
   },
   {
@@ -60,8 +60,8 @@ export const skillCategories: SkillCategory[] = [
       en: "DevOps / Infra",
     },
     items: {
-      es: ["Git", "GitHub", "CI/CD básico", "Docker (básico)", "Vercel", "Monorepo con yarn workspaces"],
-      en: ["Git", "GitHub", "Basic CI/CD", "Docker (basic)", "Vercel", "Monorepo with yarn workspaces"],
+      es: ["Git", "GitHub", "GitHub Actions (CI/CD)", "Docker", "AWS (EC2, S3, SES)", "Vercel", "Monorepo con yarn workspaces"],
+      en: ["Git", "GitHub", "GitHub Actions (CI/CD)", "Docker", "AWS (EC2, S3, SES)", "Vercel", "Monorepo with yarn workspaces"],
     },
   },
   {

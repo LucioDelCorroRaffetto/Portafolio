@@ -17,13 +17,13 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Lucio Del Corro Raffetto · Full Stack Developer",
   description:
-    "Portfolio de Lucio Del Corro Raffetto — Full Stack Developer con foco en TypeScript, React, Node.js y arquitectura limpia. Team Lead en ForIT Software Factory.",
-  metadataBase: new URL("https://lucio-portfolio.vercel.app"),
+    "Portfolio de Lucio Del Corro Raffetto — Full Stack Developer con foco en TypeScript, React, Node.js y arquitectura limpia. Lideré un equipo de 6 desarrolladores en ForIT Software Factory.",
+  metadataBase: new URL("https://lucio-dev.vercel.app"),
   openGraph: {
     title: "Lucio Del Corro Raffetto · Full Stack Developer",
     description:
-      "Full Stack Developer · TypeScript · React · Node.js · Team Lead",
-    url: "https://lucio-portfolio.vercel.app",
+      "Full Stack Developer · TypeScript · React · Node.js · AWS",
+    url: "https://lucio-dev.vercel.app",
     siteName: "Lucio Del Corro Portfolio",
     images: [
       {
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Lucio Del Corro Raffetto · Full Stack Developer",
     description:
-      "Full Stack Developer · TypeScript · React · Node.js · Team Lead",
+      "Full Stack Developer · TypeScript · React · Node.js · AWS",
   },
   robots: {
     index: true,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     "TypeScript",
     "React",
     "Node.js",
-    "Team Lead",
+    "AWS",
     "Clean Architecture",
     "TDD",
     "Portfolio",
@@ -63,7 +63,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Lucio Del Corro Raffetto",
-  url: "https://lucio-portfolio.vercel.app",
+  url: "https://lucio-dev.vercel.app",
   jobTitle: "Full Stack Developer",
   worksFor: {
     "@type": "Organization",
@@ -87,6 +87,7 @@ const jsonLd = {
     "TDD",
     "PostgreSQL",
     "Docker",
+    "AWS",
   ],
 };
 

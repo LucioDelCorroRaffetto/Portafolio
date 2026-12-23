@@ -93,16 +93,16 @@ export const projects: Project[] = [
       en: "ZLE Store – Wholesale E-commerce",
     },
     shortDescription: {
-      es: "Plataforma de e-commerce mayorista en desarrollo activo. Proyecto profesional donde ejerzo como Team Lead.",
-      en: "Wholesale e-commerce platform in active development. Professional project where I work as Team Lead.",
+      es: "Plataforma de e-commerce mayorista en desarrollo activo. Proyecto profesional que lideré durante 2026 y donde sigo como desarrollador.",
+      en: "Wholesale e-commerce platform in active development. Professional project I led during 2026 and where I continue as a developer.",
     },
     longDescription: {
-      es: "E-commerce mayorista con arquitectura limpia y monorepo. Soy el Team Lead técnico del equipo: tomo decisiones de arquitectura, hago code review, priorizo features y acompaño al equipo.",
-      en: "Wholesale e-commerce with clean architecture and monorepo setup. I'm the technical Team Lead: I make architecture decisions, do code reviews, prioritize features and support the team.",
+      es: "E-commerce mayorista con arquitectura limpia y monorepo. Fui Technical Lead del equipo entre marzo y diciembre de 2026: tomé decisiones de arquitectura, hice code review, prioricé features y acompañé al equipo.",
+      en: "Wholesale e-commerce with clean architecture and monorepo setup. I was the team's Technical Lead from March to December 2026: I made architecture decisions, did code reviews, prioritized features and supported the team.",
     },
     role: {
-      es: "Team Lead – ForIT Software Factory",
-      en: "Team Lead – ForIT Software Factory",
+      es: "Full Stack Developer (ex Technical Lead) – ForIT Software Factory",
+      en: "Full Stack Developer (former Technical Lead) – ForIT Software Factory",
     },
     techStack: [
       "typescript",
@@ -119,14 +119,14 @@ export const projects: Project[] = [
       es: [
         "Monorepo con Yarn Workspaces: librerías compartidas entre frontend, backend y dominio.",
         "Arquitectura Limpia con separación estricta entre capas (dominio, infra, UI).",
-        "TDD aplicado desde el inicio con Vitest.",
+        "Tests unitarios con Vitest sobre código que ya estaba en producción.",
         "Docker para entorno de desarrollo reproducible.",
         "Storybook para documentar y aislar componentes de UI.",
       ],
       en: [
         "Monorepo with Yarn Workspaces: shared libraries across frontend, backend and domain.",
         "Clean Architecture with strict layer separation (domain, infra, UI).",
-        "TDD from the start with Vitest.",
+        "Unit tests with Vitest on code that was already in production.",
         "Docker for reproducible development environments.",
         "Storybook to document and isolate UI components.",
       ],
@@ -138,8 +138,8 @@ export const projects: Project[] = [
         en: "Active professional project at ForIT Software Factory.",
       },
       ownership: {
-        es: "Team Lead técnico: decisiones de arquitectura, code review, mentoría al equipo y priorización.",
-        en: "Technical Team Lead: architecture decisions, code review, team mentoring and prioritization.",
+        es: "Como Technical Lead: decisiones de arquitectura, code review, mentoría al equipo y priorización.",
+        en: "As Technical Lead: architecture decisions, code review, team mentoring and prioritization.",
       },
       metrics: {
         es: "6 devs liderados · 5 módulos en sprint · monorepo de 4 paquetes",
@@ -203,8 +203,8 @@ export const projects: Project[] = [
         en: "Professional project for AMIA within ForIT Software Factory.",
       },
       ownership: {
-        es: "Rol principal: Developer Ownership (evolución desde Developer → Developer Quality). Soy el más veterano del proyecto: tomo decisiones técnicas junto al leader, guío al equipo y actúo como mentor tanto del producto (múltiples funcionalidades) como de compañeros que se incorporan. Referente técnico del proyecto.",
-        en: "Lead role: Developer Ownership (evolved from Developer → Developer Quality). I'm the most senior on the project: I make technical decisions with the leader, guide the team and act as mentor both for the product (many features) and for new joiners. Technical go-to for the project.",
+        es: "Rol principal: Developer Ownership (evolución desde Developer → Developer Quality). Llegué a ser el más veterano del proyecto: tomé decisiones técnicas junto al líder, guié al equipo y fui mentor tanto del producto (múltiples funcionalidades) como de compañeros que se incorporan. Referente técnico del proyecto.",
+        en: "Lead role: Developer Ownership (evolved from Developer → Developer Quality). I became the longest-standing member of the project: I made technical decisions with the leader, guided the team and mentored both for the product (many features) and for new joiners. Technical go-to for the project.",
       },
       metrics: {
         es: "8 módulos en producción · 2 roles de usuario · TDD con Vitest",
@@ -441,52 +441,6 @@ export const projects: Project[] = [
       context: {
         es: "Proyecto integrador del programa de Programación Web Full Stack.",
         en: "Capstone project for the Web Full Stack program.",
-      },
-    },
-  },
-  {
-    slug: "cute-valentine",
-    type: "frontend",
-    featured: false,
-    status: "personal",
-    title: {
-      es: "Cute Valentine – App de San Valentín",
-      en: "Cute Valentine – Valentine's Day App",
-    },
-    shortDescription: {
-      es: "Micro-app frontend con un botón 'No' que huye del cursor. Enfoque en UX de detalle y comportamiento interactivo.",
-      en: "Frontend micro-app with a 'No' button that escapes the cursor. Focus on detailed UX and interactive behavior.",
-    },
-    longDescription: {
-      es: "Aplicación de San Valentín con una propuesta simple pero con mucha atención al detalle: el botón 'No' escapa al hover y al tap, haciendo la elección inevitable. Sin dependencias, una sola página.",
-      en: "Valentine's Day app with a simple premise but strong attention to detail: the 'No' button escapes hover and tap, making the choice inevitable. No dependencies, single page.",
-    },
-    role: {
-      es: "Frontend Developer (proyecto personal)",
-      en: "Frontend Developer (personal project)",
-    },
-    techStack: ["javascript"],
-    architectureHighlights: {
-      es: [
-        "Botón 'No' evasivo: lógica de escape al hover y al touch en mobile.",
-        "Animación de celebración con corazones flotantes (se detiene a los 4s para captura).",
-        "Sin dependencias — HTML, CSS y JS vanilla.",
-        "Mobile-first y totalmente responsive.",
-      ],
-      en: [
-        "Elusive 'No' button: escape logic on hover and touch on mobile.",
-        "Celebration animation with floating hearts (stops after 4s for screenshots).",
-        "Zero dependencies — plain HTML, CSS and vanilla JS.",
-        "Mobile-first and fully responsive.",
-      ],
-    },
-    links: {
-      github: "https://github.com/LucioDelCorroRaffetto/cute-valentine",
-    },
-    meta: {
-      context: {
-        es: "Proyecto personal para explorar interacciones juguetonas y detalle en UX.",
-        en: "Personal project to explore playful interactions and UX attention to detail.",
       },
     },
   },
