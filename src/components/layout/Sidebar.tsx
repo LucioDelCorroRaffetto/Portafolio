@@ -119,7 +119,7 @@ export function Sidebar({
 
         {/* ── 3. Download CV button ── */}
         <a
-          href="/CV-LucioDelCorroRaffetto-2026.pdf"
+          href="/CV-Lucio-Del-Corro-Raffetto.pdf"
           download
           className="flex w-full items-center justify-center gap-1.5 rounded-md border border-[color:var(--border)] bg-transparent px-3 py-1.5 text-[11px] font-medium text-muted transition-colors hover:border-[color:var(--accent)]/60 hover:bg-[color:var(--background-soft)] hover:text-foreground"
         >
